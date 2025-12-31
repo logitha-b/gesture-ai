@@ -1,73 +1,91 @@
-# Welcome to your Lovable project
+Hands to Words – Sign Language Translation System
+📌 Project Overview
 
-## Project info
+Hands to Words is a web-based application designed to translate hand gestures (sign language) into readable text and hearable audio. The primary goal of this project is to bridge the communication gap between hearing-impaired individuals and the general public using modern web technologies and basic AI concepts.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This application captures hand gestures, processes them, and converts them into meaningful words that can be displayed as text or played as audio output.
 
-## How can I edit this code?
+🎯 Objectives
 
-There are several ways of editing your application.
+To recognize hand gestures representing sign language
 
-**Use Lovable**
+To convert gestures into readable words
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+To provide audio output for recognized signs
 
-Changes made via Lovable will be committed automatically to this repo.
+To create an accessible and user-friendly interface
 
-**Use your preferred IDE**
+🧠 Key Features
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Real-time hand gesture recognition
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Text output for detected gestures
 
-Follow these steps:
+Audio playback of translated words
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Simple and intuitive user interface
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Web-based implementation (no installation required)
 
-# Step 3: Install the necessary dependencies.
-npm i
+🛠️ Technologies Used
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Frontend: HTML, CSS, JavaScript
 
-**Edit a file directly in GitHub**
+Gesture Recognition: Computer Vision concepts
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Audio Output: Web Speech / Text-to-Speech API
 
-**Use GitHub Codespaces**
+Deployment: Web hosting platform
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+📂 Project Structure
+Hands-to-Words/
+│
+├── index.html        # Main UI
+├── style.css         # Styling
+├── script.js         # Gesture recognition & logic
+├── assets/           # Images, icons, audio files
+└── README.md         # Project documentation
 
-## What technologies are used for this project?
+🚀 How to Run the Project
 
-This project is built with:
+Clone the repository:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+git clone <repository-url>
 
-## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Open the project folder.
 
-## Can I connect a custom domain to my Lovable project?
+Run index.html in any modern web browser.
 
-Yes, you can!
+Allow camera access for gesture detection.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+💡 Use Cases
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Assisting hearing-impaired individuals
+
+Educational tool for learning sign language
+
+Human–computer interaction research
+
+Accessibility-focused applications
+
+🔮 Future Enhancements
+
+Support for more sign language gestures
+
+Sentence-level gesture recognition
+
+Improved accuracy using machine learning models
+
+Mobile responsiveness
+
+Multi-language support
+
+👩‍💻 Author
+
+Logitha B
+Student | Aspiring Software Developer
+
+📜 License
+
+This project is developed for educational and academic purposes.
